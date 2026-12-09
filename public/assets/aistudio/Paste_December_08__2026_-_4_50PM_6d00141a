@@ -1,0 +1,739 @@
+# COMPLETE WEBSITE BUILD REQUEST
+# PROJECT NAME: JUGNOO A RAY OF HOPE
+# Build a brand-new website from zero. Do not ask questions.
+
+You are an expert full-stack web development AI. Build a complete, polished, working website for the ministry described below. This is a NEW standalone project. Treat this brief as the entire project background. Do not assume that any previous website, project, codebase, brand, or conversation exists. Do not reuse an existing project. Start the website from a clean project structure.
+
+The deliverable must be the actual website and working source files, not another prompt, plan, mock-up, screenshot, or explanation.
+
+============================================================
+1. WEBSITE IDENTITY
+============================================================
+
+Exact website / ministry brand name:
+
+JUGNOO A RAY OF HOPE
+
+Ministry leader:
+
+Pastor Mushtaq Afzal Bhatti
+
+Ministry type:
+
+Independent Christian Ministry
+
+Base city:
+
+Lahore, Pakistan
+
+Suggested tagline:
+
+Share Faith • Serve People • Bring Hope
+
+Use the exact brand spelling “JUGNOO A RAY OF HOPE” consistently in the website title, header, logo/wordmark, footer, page metadata, admin dashboard, and browser title.
+
+Create a new, independent visual identity for JUGNOO A RAY OF HOPE. Do not derive the brand from any unrelated existing website or template. If the owner attaches a new JUGNOO logo, use that logo as supplied and preserve its proportions. If no new logo is attached, create a tasteful text-based wordmark reading “JUGNOO A RAY OF HOPE” with a simple, respectful visual symbol. Do not invent a registered charity status, legal registration, denomination, or official affiliation.
+
+============================================================
+2. MINISTRY BACKGROUND — USE THESE FACTS ACCURATELY
+============================================================
+
+Pastor Mushtaq Afzal Bhatti is an independent Christian minister based in Lahore, Pakistan.
+
+He currently:
+- Visits and serves in different churches and locations.
+- Shares Bible messages and preaching.
+- Participates in or leads worship when invited.
+- Participates in prayer gatherings.
+- Helps people and performs community service.
+- Can be invited by churches, organizers, and individuals for Bible preaching, worship, prayer meetings, church programs, and other Christian events.
+
+Important factual distinction:
+- This is an independent ministry led by one pastor.
+- The pastor does NOT currently own or operate a permanent church building.
+- Do not claim that the ministry has its own church building, a permanent congregation, a fixed church street address, or a regular weekly service schedule.
+- The pastor serves at different churches and locations.
+- A church may be established in the future, but do not present that as something that already exists.
+
+The pastor has a degree, but the exact degree name, subject, educational institution, and year have not yet been provided. Do not invent these details. Provide editable biography fields in the private admin panel and keep unverified education details hidden until the owner enters them.
+
+Do not invent years of ministry experience, ordination details, awards, certificates, family information, achievements, or statistics.
+
+============================================================
+3. VERIFIED CONTACT INFORMATION AND UNCONFIRMED DETAILS
+============================================================
+
+Base city:
+Lahore, Pakistan.
+
+Phone numbers provided:
+- 03234280546
+- 03334738491
+
+For display, format them as:
+- +92 323 4280546
+- +92 333 4782491
+
+The owner has not confirmed which phone number(s) have WhatsApp. In the admin dashboard, add a separate setting for each number:
+- Show phone number.
+- Enable WhatsApp contact button.
+
+Do not show a WhatsApp button for a number until the administrator confirms it is WhatsApp-enabled.
+
+An email was provided in this form:
+`life.of.hope.pakistan@gamil .com`
+
+This address may contain a typing error and is not verified. Do not publish it. Provide an editable email field in Admin Settings and keep public email hidden until the owner enters and verifies the correct address.
+
+Do not invent:
+- A street address.
+- A church building address.
+- Weekly service timings.
+- Extra phone numbers.
+- Social media usernames or links.
+- Email addresses.
+- Event venues or event schedules.
+
+============================================================
+4. REQUIRED TECHNOLOGY AND ARCHITECTURE
+============================================================
+
+Build a full-stack website using:
+
+Backend:
+- Python.
+- Django using a currently supported stable release.
+- Django ORM and database migrations.
+- Django authentication, permissions, and secure sessions.
+- Server-rendered Django templates.
+- Secure server-side form processing.
+
+Frontend:
+- HTML5.
+- CSS3.
+- Minimal vanilla JavaScript where necessary.
+- Responsive and accessible components.
+- Mobile-first layouts for Android phones, then tablets and desktop browsers.
+
+Use real separate server-rendered pages. This must not be a single-page application that only swaps sections or scrolls to anchors.
+
+Production deployment target:
+- Google Cloud Run.
+- Persistent database such as PostgreSQL.
+- Persistent object/media storage such as Google Cloud Storage.
+- Environment variables for configuration.
+- Secret Manager for production secrets where available.
+- Gunicorn or another appropriate production WSGI server.
+- HTTPS.
+- Health-check endpoint.
+
+Do not rely on Cloud Run's temporary container filesystem for permanent uploaded photos or videos. Do not hard-code passwords, API keys, secrets, database credentials, or private VAPID keys in source code.
+
+Provide a local development mode that can run using a documented local database and local media storage.
+
+============================================================
+5. DESIGN AND BRAND STYLE
+============================================================
+
+Create a high-quality, welcoming, professional, modern Christian ministry website.
+
+Style:
+- Clean, elegant, respectful, trustworthy, and peaceful.
+- Not crowded or overloaded.
+- Strong visual hierarchy and generous spacing.
+- Good readability on small mobile screens.
+- Professional rather than cartoonish or overly decorative.
+
+Suggested palette:
+- Deep navy blue: #091D50
+- Warm gold: #D6A83D
+- Warm white: #F8F7F2
+- Light sky blue: #E8F2FF
+- Readable dark text: deep charcoal/navy
+
+Use the supplied JUGNOO logo if the owner attaches one. Keep the logo's proportions and design intact.
+
+If there is no supplied logo:
+- Create a simple elegant wordmark using the exact brand name.
+- Do not claim it is an uploaded official logo.
+- Provide a way for the administrator to upload the final logo later.
+
+IMAGE AND MEDIA RULES:
+- Use only images uploaded or explicitly provided by the owner.
+- Do not add stock photos of pastors, churches, worshippers, crowds, or Bibles.
+- Do not generate fake worship photos or fake ministry images.
+- Do not add any sample worship videos.
+- Do not create fictional sermon thumbnails.
+- Do not add fake event photographs.
+- Do not add fake testimonials, ratings, awards, follower counts, or ministry impact statistics.
+- If real media has not yet been uploaded, use clean text-only empty states.
+- Do not use an unrelated person's portrait.
+- Do not manipulate the pastor's face or make him look like another person.
+
+============================================================
+6. REQUIRED INDEPENDENT PAGES AND NAVIGATION
+============================================================
+
+The website MUST use genuinely separate pages with their own URLs.
+
+When a visitor clicks a menu item, a different page must open. Do not put the entire website on one long homepage. Do not use anchor links that only scroll to sections. Every route must work if opened directly in Chrome and after refreshing.
+
+Create these public pages:
+
+1. Home — /
+2. About Pastor — /about-pastor/
+3. Ministry — /ministry/
+4. Messages & Videos — /messages/
+5. Photo Gallery — /gallery/
+6. Daily Updates — /updates/
+7. Events — /events/
+8. Help & Community Service — /help/
+9. Prayer Request — /prayer-request/
+10. Invite Pastor — /invite-pastor/
+11. Contact — /contact/
+12. Privacy Policy — /privacy-policy/
+
+Each page must:
+- Have a real Django route and view.
+- Have its own template or a distinct page template extending a shared base template.
+- Have a unique page title and meta description.
+- Include a consistent header and footer.
+- Work by direct URL entry in Chrome.
+- Work when refreshed.
+- Have working internal links.
+- Be responsive on mobile, tablet, and desktop.
+
+Navigation:
+- Desktop: clear, well-spaced horizontal menu.
+- Mobile: working hamburger menu.
+- Include all main public pages.
+- Show the active page.
+- No decorative or dead menu items.
+- Long mobile menu may be collapsible but must remain easy to use.
+
+============================================================
+7. HOME PAGE
+============================================================
+
+The homepage should include:
+
+A. Header:
+- JUGNOO A RAY OF HOPE wordmark/logo.
+- Main navigation.
+- Clear Prayer Request and Invite Pastor actions.
+
+B. Hero:
+- Exact brand name: JUGNOO A RAY OF HOPE.
+- Pastor Mushtaq Afzal Bhatti.
+- Independent Christian Ministry.
+- Base city: Lahore, Pakistan.
+- A concise, accurate introduction explaining that the ministry serves people through Bible preaching, worship, prayer, and practical help at different locations.
+- Buttons:
+  “Watch Messages”
+  “Request Prayer”
+  “Invite Pastor”
+- Use the owner's supplied new JUGNOO logo or real portrait if provided. Otherwise use a polished typographic hero without invented photography.
+
+C. About preview:
+- A short accurate introduction.
+- Link to the separate About Pastor page.
+
+D. Latest messages:
+- Show only videos/messages actually published by the administrator.
+- If none exist, show a clean empty state.
+
+E. Latest updates:
+- Show only real updates created by the administrator.
+
+F. Photo gallery preview:
+- Show only real administrator-uploaded images.
+- If none exist, show a text-only empty state.
+
+G. Invitation section:
+- Explain that churches and event organizers can invite the pastor for Bible preaching, worship, prayer meetings, church programs, and Christian events.
+- Link to the separate Invite Pastor page.
+
+H. Prayer section:
+- Invite visitors to send a private prayer request.
+- Link to the separate Prayer Request page.
+
+I. Footer:
+- JUGNOO A RAY OF HOPE.
+- Pastor Mushtaq Afzal Bhatti.
+- Lahore, Pakistan.
+- Confirmed phone numbers.
+- All main page links.
+- Privacy Policy.
+- Tagline.
+
+============================================================
+8. ABOUT PASTOR PAGE
+============================================================
+
+Create a separate About Pastor page.
+
+Show only confirmed information:
+- Pastor Mushtaq Afzal Bhatti.
+- Independent Christian ministry leader.
+- Based in Lahore, Pakistan.
+- Serves in different churches and locations.
+- Involved in Bible preaching, worship, prayer, and helping people.
+
+Create editable biography fields for:
+- Education / degree.
+- Ministry history.
+- Personal introduction.
+- Additional verified ministry details.
+
+Keep unconfirmed fields hidden until the administrator enters and approves accurate information. Do not make up a degree or educational institution.
+
+============================================================
+9. MINISTRY PAGE
+============================================================
+
+Create a separate Ministry page explaining the work of JUGNOO A RAY OF HOPE.
+
+Editable ministry sections:
+- Bible preaching and teaching.
+- Worship ministry.
+- Prayer ministry.
+- Community help and service.
+- Ministry visits to different churches.
+- Invitations to Christian events.
+
+Use accurate wording. Do not describe this as a permanent church with its own building.
+
+============================================================
+10. MESSAGES AND VIDEOS PAGE
+============================================================
+
+Create `/messages/` as a separate page.
+
+Admin must be able to:
+- Add a new message/video.
+- Enter title and description.
+- Enter publication date.
+- Add an optional Bible reference.
+- Choose category: Bible Message, Sermon, Worship, Prayer, Special Message.
+- Add a YouTube video URL for embedding.
+- Upload a video only when persistent media storage is properly configured.
+- Add an optional real thumbnail uploaded by the owner.
+- Save as draft.
+- Preview.
+- Publish.
+- Edit.
+- Unpublish.
+- Delete.
+
+Every published item must have its own detail page and URL.
+
+Do not create fake videos or thumbnails. If no videos exist, show:
+“No messages have been published yet.”
+
+============================================================
+11. PHOTO GALLERY
+============================================================
+
+Create `/gallery/` as a separate page.
+
+Features:
+- Upload actual ministry photographs from a mobile phone.
+- Add caption.
+- Add date.
+- Add optional location.
+- Add category.
+- Add alt text.
+- Draft/published status.
+- Responsive gallery.
+- Optional accessible lightbox.
+
+Production uploads must be stored in persistent object storage. Do not store permanent media only inside the Cloud Run container.
+
+If there are no images, show a clean text-only empty state.
+
+============================================================
+12. DAILY UPDATES
+============================================================
+
+Create `/updates/` as a separate page.
+
+Features:
+- Publish daily ministry updates.
+- Title.
+- Text/content.
+- Date.
+- Optional real uploaded photo.
+- Draft/published status.
+- Newest published items first.
+- Each update opens as its own detail page.
+- Admin can edit, unpublish, and delete.
+
+Never fabricate daily activities or dates.
+
+============================================================
+13. EVENTS
+============================================================
+
+Create `/events/` as a separate page.
+
+Admin event fields:
+- Event title.
+- Description.
+- Date.
+- Optional time.
+- City/location.
+- Optional host church or organizer.
+- Event type.
+- Status.
+
+Event categories may include:
+- Bible preaching.
+- Worship service.
+- Prayer meeting.
+- Church program.
+- Special Christian event.
+
+Clearly distinguish upcoming, completed, and cancelled events. Do not invent event details or venues.
+
+============================================================
+14. HELP AND COMMUNITY SERVICE PAGE
+============================================================
+
+Create `/help/` as a separate page describing the ministry's interest in helping people and serving the community.
+
+Allow the administrator to publish verified updates about real help/service activities. Do not invent beneficiaries, donations, amounts, photographs, case histories, or impact figures.
+
+If visitors can contact the ministry about help, use a clear form and store submissions privately. Do not promise financial assistance or services that the ministry has not confirmed.
+
+============================================================
+15. PRIVATE PRAYER REQUEST PAGE
+============================================================
+
+Create `/prayer-request/`.
+
+Public form fields:
+- Name (optional).
+- Phone or email (optional).
+- Prayer request message (required).
+- Consent checkbox.
+
+Privacy:
+- Prayer requests must remain private.
+- Never show prayer requests publicly.
+- Only the authenticated administrator may view them.
+- Protect submissions with CSRF, validation, and spam prevention.
+- Do not expose prayer messages in public URLs, page source, search results, or public APIs.
+- Do not email private requests to an unverified email address.
+- Show confirmation only after successfully saving the request.
+
+Admin can:
+- View requests.
+- Mark new / in progress / completed.
+- Add private admin notes.
+- Delete requests securely.
+
+============================================================
+16. INVITE PASTOR PAGE
+============================================================
+
+Create `/invite-pastor/`.
+
+Explain that people, churches, and organizers may invite Pastor Mushtaq Afzal Bhatti for:
+- Bible preaching / sharing a message.
+- Worship service.
+- Prayer meeting.
+- Church program.
+- Special Christian event.
+- Other ministry service.
+
+Invitation form:
+- Requester's name.
+- Church/organization (optional).
+- Contact number.
+- Email (optional).
+- City.
+- Venue/location.
+- Requested service.
+- Preferred date.
+- Preferred time (optional).
+- Additional message.
+
+Save requests privately for administrator review.
+
+Statuses:
+- New.
+- Contacted.
+- Accepted.
+- Declined.
+- Completed.
+
+Do not claim that all invitations are automatically accepted.
+
+============================================================
+17. CONTACT PAGE
+============================================================
+
+Create `/contact/`.
+
+Display:
+Base city: Lahore, Pakistan.
+
+Phone numbers:
+- +92 323 4280546
+- +92 333 4782491
+
+Use separate administrator settings to control whether each phone number is shown and whether a WhatsApp button is enabled. Do not assume WhatsApp is active for either number until confirmed by the owner.
+
+Keep email hidden until the correct email has been entered and verified by the owner.
+
+Contact form:
+- Name.
+- Phone/email.
+- Subject.
+- Message.
+- Consent.
+- Private admin storage.
+- Spam protection and server-side validation.
+
+============================================================
+18. SECURE SINGLE-ADMIN DASHBOARD
+============================================================
+
+Create a private administration dashboard that is easy to use on Android phones.
+
+Suggested username:
+`pastor.mushtaq.bhatti`
+
+Do not hard-code a password. On first-time setup, require the owner to create a strong password securely. Disable public registration. Only the authorized administrator should have access.
+
+Dashboard sections:
+1. Overview.
+2. Messages & Videos.
+3. Photos.
+4. Daily Updates.
+5. Events.
+6. Prayer Requests.
+7. Invitations.
+8. Contact Messages.
+9. Help/Service Updates.
+10. Pastor Biography.
+11. Contact Settings.
+12. Branding / Logo.
+13. Notification Settings.
+14. Account Security.
+
+For each content type provide:
+- Create.
+- Edit.
+- Save draft.
+- Preview.
+- Publish.
+- Unpublish.
+- Delete with confirmation.
+
+Useful mobile dashboard shortcuts:
+- Add Video Message.
+- Add Photo.
+- Publish Daily Update.
+- Add Event.
+- View Prayer Requests.
+- View Invitations.
+- View Contact Messages.
+
+Use Django secure password hashing, permissions, CSRF protection, secure cookies/sessions, login throttling, logout, and HTTPS in production.
+
+Never expose the admin dashboard to visitors who are not authenticated.
+
+============================================================
+19. MEDIA STORAGE AND UPLOADS
+============================================================
+
+The pastor must be able to manage daily content from a mobile phone without editing code.
+
+Photos:
+- Accept JPEG, PNG, and WebP.
+- Validate MIME type, extension, and file size server-side.
+- Store persistently in production.
+- Generate optimized sizes where appropriate.
+- Keep alt text support.
+
+Videos:
+- Support YouTube URL embedding.
+- Direct uploads only when persistent object storage is configured.
+- Configure allowed file formats and maximum file sizes.
+- Never accept executable files.
+- Do not display a fake success message when upload fails.
+- Make it clear in the admin dashboard whether a video is embedded or directly uploaded.
+
+Cloud Run containers are ephemeral. Use Google Cloud Storage or another persistent object-storage service for production uploads.
+
+============================================================
+20. OPTIONAL BROWSER PUSH NOTIFICATIONS
+============================================================
+
+Provide an optional subscription system for visitors who want notifications about newly published ministry posts.
+
+Use:
+- Service worker.
+- Web Push standard.
+- Visitor consent.
+- VAPID keys stored securely in environment variables.
+
+Never expose the private VAPID key to browser JavaScript.
+
+If notification credentials are not configured:
+- Disable the feature clearly.
+- Show an administrator setup notice.
+- Do not pretend notifications were sent.
+
+Core website pages and content must work without push notifications.
+
+============================================================
+21. DATABASE MODELS
+============================================================
+
+Create suitable Django models for:
+- MinistryProfile.
+- Message / VideoMessage.
+- Photo.
+- DailyUpdate.
+- MinistryEvent.
+- HelpServiceUpdate.
+- PrayerRequest.
+- PastorInvitation.
+- ContactMessage.
+- NotificationSubscription (if push notifications are configured).
+- SiteSettings.
+
+Use timestamps, slugs, publication status, suitable database indexes, and clear separation between public content and private submissions.
+
+Do not expose private records through public views or APIs.
+
+============================================================
+22. SEO, ACCESSIBILITY, PRIVACY, PERFORMANCE
+============================================================
+
+SEO:
+- Unique page title and meta description for each page.
+- Open Graph metadata.
+- XML sitemap.
+- robots.txt.
+- Canonical URLs.
+- Structured data only for verified facts.
+
+Accessibility:
+- Semantic HTML.
+- Proper heading hierarchy.
+- Labels for every form field.
+- Keyboard-accessible navigation.
+- Visible focus styles.
+- Sufficient color contrast.
+- Descriptive alt text.
+- Mobile-friendly tap targets.
+
+Performance:
+- Optimize uploaded images.
+- Lazy-load below-the-fold images.
+- Avoid heavy JavaScript.
+- Keep pages fast on mobile connections.
+- Do not autoplay large videos.
+
+Privacy:
+- Keep prayer requests, invitations, and contact submissions private.
+- Collect only necessary information.
+- Provide a Privacy Policy.
+- Do not promise guaranteed response times.
+
+============================================================
+23. DOMAIN AND DEPLOYMENT
+============================================================
+
+Deploy the finished Django website to Google Cloud Run.
+
+Include:
+- Dockerfile.
+- requirements.txt.
+- Gunicorn setup.
+- Production settings.
+- Environment variable template without secrets.
+- Database configuration.
+- Persistent media storage configuration.
+- Static file setup.
+- Health-check endpoint.
+- Migration instructions.
+- First administrator creation instructions.
+- HTTPS instructions.
+- Custom domain connection guide.
+
+The owner may purchase a custom domain later. Do not claim any domain is purchased or available. Explain how to connect the actually purchased domain using DNS records provided by Google Cloud. Never invent DNS records.
+
+============================================================
+24. DIRECT BROWSER PREVIEW AND DOWNLOAD — NO ZIP
+============================================================
+
+The owner does NOT want a ZIP archive.
+
+Required delivery:
+1. Create the actual working website.
+2. Provide a live browser preview URL that opens directly in Chrome if the environment supports it.
+3. Deploy/publish it and provide the actual public website URL if deployment credentials and permissions are available.
+4. Provide a separate secure admin login URL.
+5. Provide source files without packaging them into ZIP/RAR. If supported, export a normal project folder or make individual source files directly downloadable.
+6. Include a simple “Open Website” link to the real preview/deployed website.
+
+IMPORTANT TECHNICAL TRUTH:
+A full-stack Django website with secure login, private forms, database, and uploads cannot run as a complete system just by opening one HTML file using `file://` in Chrome. It requires a running server and persistent backend. Do not misrepresent a static preview as the fully working backend.
+
+If direct deployment or direct folder export is not supported:
+- State that limitation honestly.
+- Provide the real preview if available.
+- Provide individual source files or a normal folder export without ZIP, if the platform supports it.
+- Give the exact next deployment step.
+- Do not invent a live URL.
+- Do not claim successful deployment if it did not happen.
+
+============================================================
+25. QUALITY ASSURANCE BEFORE DELIVERY
+============================================================
+
+Run all available checks before claiming completion:
+
+- Django system check.
+- Database migrations.
+- Home page returns HTTP 200.
+- Every separate page route returns HTTP 200.
+- Every menu link opens its own page.
+- Direct page URL opening works.
+- Refresh works.
+- Mobile menu works.
+- Admin login and logout work.
+- Public registration is disabled.
+- Anonymous visitors cannot access private admin pages.
+- Admin can create and publish messages.
+- Published messages appear publicly.
+- Admin can create daily updates.
+- Photo upload works when persistent storage is configured.
+- Prayer requests save privately.
+- Visitors cannot read prayer requests.
+- Invitations save privately.
+- Contact form submissions save privately.
+- Links and buttons work.
+- No fictional posts, images, videos, testimonials, or events.
+- Contact details are displayed according to verified settings.
+- No secrets are present in source code.
+
+Report which checks passed and which could not be run. Do not claim an untested feature is working.
+
+============================================================
+FINAL INSTRUCTION
+============================================================
+
+Build JUGNOO A RAY OF HOPE as a brand-new, complete, professional, secure, responsive, multi-page Django/Python Christian ministry website.
+
+Do not ask follow-up questions. Do not return another prompt or a plan. Build the website and produce the real deliverables now.
+
+Use only the confirmed information in this specification. Do not invent personal, educational, church, contact, event, ministry, or impact information. Do not add fake worship videos or stock ministry photos.
+
+Every main menu item must open a separate page. The single pastor must be able to log in privately from an Android phone and upload real daily photos, videos, messages, and ministry updates.
+
+Provide the real browser preview URL and public deployed URL if deployment is successfully completed. Provide source files without ZIP archives where supported. Be explicit about anything that still requires the owner's domain purchase, DNS setup, cloud credentials, or persistent media storage.
